@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+data/ptk007_index/
+uploads/
+reports/
+*.pdf
+__pycache__/
+*.py[cod]
+venv/
+.env
+data/ptk007_index/
+uploads/
+reports/
+*.pdf
