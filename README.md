@@ -1,4 +1,5 @@
 # PTK 007 Neuro-Symbolic Compliance Audit System v2.0
+![Sovereign Audit Copilot Poster](Sovereign_Audit_Copilot_Poster_Hackathon_AI_ML_Hulu_Migas_2026.jpg)
 # Automated Contract Compliance for SKK Migas Upstream Oil & Gas
 
 ## Architecture: 5-Layer Neuro-Symbolic
